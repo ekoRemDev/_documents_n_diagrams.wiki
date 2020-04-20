@@ -22,11 +22,11 @@ prefs.clear()
 * Global Key
 
 `
-class EntranceStep01 extends StatefulWidget {
-  @override
-  _EntranceStep01State createState() => _EntranceStep01State();
-}
-
+`class EntranceStep01 extends StatefulWidget {
+`  @override
+`  _EntranceStep01State createState() => _EntranceStep01State();
+`}
+`
 `
  
 
