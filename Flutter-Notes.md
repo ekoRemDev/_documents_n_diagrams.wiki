@@ -1,8 +1,10 @@
+
+## CLI tips
 flutter build apk --split-per-abi
 
 flutter run release
 
-### Connect devices via LAN
+# Connect devices via LAN
 * connect device
 * get ip address of devices
 
