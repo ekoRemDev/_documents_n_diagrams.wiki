@@ -24,8 +24,11 @@ prefs.clear()
 
 
 `class EntranceStep01 extends StatefulWidget {`
+
   `@override`
+
   `_EntranceStep01State createState() => _EntranceStep01State();`
+
 `}`
 
 
