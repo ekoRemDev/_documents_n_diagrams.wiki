@@ -12,3 +12,6 @@ flutter run release
 * -> flutter devices
   * SM A510F • 192.168.0.100:5555 • android-arm • Android 7.0 (API 24)
 
+### Clear All Shared Preferences
+prefs.clear()
+
