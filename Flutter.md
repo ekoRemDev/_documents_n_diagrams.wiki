@@ -16,13 +16,17 @@ flutter run release
 prefs.clear()
 
 ### Keys
-* Value Key
-* Object Key
-* Unique Key
-* Global Key
 
 
 
+* Stateless Widget
+* Stateful Widget
+* Inherited Widget
+* Keys
+ * Value Key
+ * Object Key
+ * Unique Key
+ * Global Key
 
 
  
