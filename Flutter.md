@@ -15,3 +15,18 @@ flutter run release
 ### Clear All Shared Preferences
 prefs.clear()
 
+### Keys
+* Value Key
+* Object Key
+* Unique Key
+* Global Key
+
+`
+class EntranceStep01 extends StatefulWidget {
+  @override
+  _EntranceStep01State createState() => _EntranceStep01State();
+}
+
+`
+ 
+
