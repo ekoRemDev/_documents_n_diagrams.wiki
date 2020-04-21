@@ -4,6 +4,12 @@ flutter build apk --split-per-abi
 
 flutter run release
 
+# Flutter web
+flutter build web
+flutter config --enable-web
+flutter config --no-enable-web
+
+
 # Connect devices via LAN
 * connect device
 * get ip address of devices
