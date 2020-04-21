@@ -6,7 +6,9 @@ flutter run release
 
 # Flutter web
 flutter build web
+
 flutter config --enable-web
+
 flutter config --no-enable-web
 
 
