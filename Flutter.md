@@ -54,7 +54,7 @@ prefs.clear()
 
 * Unit Test
   * if function works as expected
-    1 control flutter_test dependency under dev_dependencies
+    -1 control flutter_test dependency under dev_dependencies
 * Widget Test
   * Testing individual widget 
 * Integration Test
