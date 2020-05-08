@@ -43,20 +43,20 @@ prefs.clear()
   * Object Key
   * Unique Key
   * Global Key
-* Element : element is created by a widget. Elements are expensive to create. If it's possible, they should be reused.  Each element has its own Lifecycle
+* Element : element is created by a widget. Elements are expensive to create. If it's possible, they should be reused.  Each element has its own Life-cycle
   * mount
   * Activate
   * Update
   * Deactivate
-  * Unmount
+  * Unmounted
 
 ##Test in Flutter
 
 * Unit Test
- * if function works as expected
+  * if function works as expected
 * Widget Test
- * 
+  * Testing individual widget 
 * Integration Test
- * Testing whole app. Using whole app as a user and control everything works as expected.
+  * Testing whole app. Using whole app as a user and control everything works as expected.
 
 
