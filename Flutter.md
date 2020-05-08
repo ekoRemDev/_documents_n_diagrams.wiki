@@ -53,7 +53,10 @@ prefs.clear()
 ##Test in Flutter
 
 * Unit Test
+ * if function works as expected
 * Widget Test
+ * 
 * Integration Test
+ * Testing whole app. Using whole app as a user and control everything works as expected.
 
 
