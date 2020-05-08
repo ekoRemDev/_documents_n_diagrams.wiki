@@ -50,4 +50,10 @@ prefs.clear()
   * Deactivate
   * Unmount
 
+##Test in Flutter
+
+* Unit Test
+* Widget Test
+* Integration Test
+
 
