@@ -21,6 +21,7 @@ flutter config --no-enable-web
 * -> adb connect 192.168.0.100
 * -> flutter devices
   * SM A510F • 192.168.0.100:5555 • android-arm • Android 7.0 (API 24)
+*  adb logcat -s Unity ActivityManager PackageManager dalvikvm DEBUG
 
 ### Clear All Shared Preferences
 prefs.clear()
