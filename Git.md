@@ -10,7 +10,7 @@ $ git remote rm destination
 
 
 
-#install the Heroku CLI
+# install the Heroku CLI
 
 Download and install the Heroku CLI.
 
@@ -23,7 +23,9 @@ Create a new Git repository
 Initialize a git repository in a new or existing directory
 
 $ cd my-project/
+
 $ git init
+
 $ heroku git:remote -a flutter-socketio-chat
 
 Deploy your application
@@ -31,8 +33,11 @@ Deploy your application
 Commit your code to the repository and deploy it to Heroku using Git.
 
 $ git add .
+
 $ git commit -am "make it better"
+
 $ git push heroku master
+
 
 Existing Git repository
 
